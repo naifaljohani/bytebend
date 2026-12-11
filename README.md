@@ -1,4 +1,4 @@
-# bytebend
+# Bytebend
 
 KiCad hardware designs for a base board that takes either a Microchip Curiosity Nano or an Arduino Nano, plus a set of plug-in application boards.
 
