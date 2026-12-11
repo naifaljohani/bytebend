@@ -2,6 +2,10 @@
 
 KiCad hardware designs for a base board that takes either a Microchip Curiosity Nano or an Arduino Nano, plus a set of plug-in application boards.
 
+<p align="center">
+  <img src="docs/boards.jpg" alt="Assembled base board with the 7-segment, analog, digital and EEPROM application boards, a Curiosity Nano and an Arduino Nano" width="300">
+</p>
+
 ## Boards
 
 ### Base board
