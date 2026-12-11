@@ -2,6 +2,10 @@
 
 KiCad hardware designs for a base board built around a Microchip Curiosity Nano, plus a set of plug-in application boards.
 
+<p align="center">
+  <img src="docs/base-board.png" alt="Base board render: DC input and regulators, mikroBUS socket, Curiosity Nano and Arduino Nano headers" width="400">
+</p>
+
 ## Layout
 
 ```
