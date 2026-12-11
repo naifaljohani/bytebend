@@ -1,0 +1,300 @@
+EESchema Schematic File Version 4
+LIBS:serial-cache
+EELAYER 29 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L serial:EEPROM U1
+U 1 1 5EE901FB
+P 6450 3150
+F 0 "U1" H 6475 3525 50  0000 C CNN
+F 1 "EEPROM" H 6475 3434 50  0000 C CNN
+F 2 "digikey-footprints:SOIC-8_W3.9mm" H 6450 3400 50  0001 C CNN
+F 3 "" H 6450 3400 50  0001 C CNN
+	1    6450 3150
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x08_Female J1
+U 1 1 5EE99771
+P 5250 3100
+F 0 "J1" H 5278 3076 50  0000 L CNN
+F 1 "j" H 5278 2985 50  0000 L CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x08_Pitch2.54mm" H 5250 3100 50  0001 C CNN
+F 3 "~" H 5250 3100 50  0001 C CNN
+	1    5250 3100
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x08_Female J2
+U 1 1 5EE9CDD2
+P 8000 3100
+F 0 "J2" H 8028 3076 50  0000 L CNN
+F 1 "j" H 8028 2985 50  0000 L CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x08_Pitch2.54mm" H 8000 3100 50  0001 C CNN
+F 3 "~" H 8000 3100 50  0001 C CNN
+	1    8000 3100
+	1    0    0    -1  
+$EndComp
+Text Notes 5250 2850 0    50   ~ 0
+AN1
+Text Notes 5250 2950 0    50   ~ 0
+RST1
+Text Notes 5250 3050 0    50   ~ 0
+CS1
+Text Notes 5250 3150 0    50   ~ 0
+SCK
+Text Notes 5250 3250 0    50   ~ 0
+MISO
+Text Notes 5250 3350 0    50   ~ 0
+MOSI
+Text Notes 5250 3450 0    50   ~ 0
++3.3V
+Text Notes 5250 3550 0    50   ~ 0
+GND
+Text Notes 8000 2850 0    50   ~ 0
+GND
+Text Notes 8000 2950 0    50   ~ 0
++5V
+Text Notes 8000 3050 0    50   ~ 0
+SDA
+Text Notes 8000 3150 0    50   ~ 0
+SCL
+Text Notes 8000 3250 0    50   ~ 0
+TX1
+Text Notes 8000 3350 0    50   ~ 0
+RX1
+Text Notes 8000 3450 0    50   ~ 0
+INT1
+Text Notes 7950 3550 0    50   ~ 0
+PWM1
+Wire Wire Line
+	6900 3100 7050 3100
+Wire Wire Line
+	7700 3200 7700 3100
+Wire Wire Line
+	7700 3100 7800 3100
+Wire Wire Line
+	7650 3300 7650 3000
+Wire Wire Line
+	7650 3000 7800 3000
+$Comp
+L power:+5V #PWR0101
+U 1 1 5EEB16CE
+P 7750 2700
+F 0 "#PWR0101" H 7750 2550 50  0001 C CNN
+F 1 "+5V" H 7765 2873 50  0000 C CNN
+F 2 "" H 7750 2700 50  0001 C CNN
+F 3 "" H 7750 2700 50  0001 C CNN
+	1    7750 2700
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7800 2900 7750 2900
+Wire Wire Line
+	7750 2900 7750 2700
+$Comp
+L power:+5V #PWR0102
+U 1 1 5EEB28A4
+P 6900 2700
+F 0 "#PWR0102" H 6900 2550 50  0001 C CNN
+F 1 "+5V" H 6915 2873 50  0000 C CNN
+F 2 "" H 6900 2700 50  0001 C CNN
+F 3 "" H 6900 2700 50  0001 C CNN
+	1    6900 2700
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6900 2700 6900 2750
+$Comp
+L power:+5V #PWR0103
+U 1 1 5EEB316D
+P 5950 2700
+F 0 "#PWR0103" H 5950 2550 50  0001 C CNN
+F 1 "+5V" H 5965 2873 50  0000 C CNN
+F 2 "" H 5950 2700 50  0001 C CNN
+F 3 "" H 5950 2700 50  0001 C CNN
+	1    5950 2700
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5950 2700 5950 3000
+$Comp
+L power:Earth #PWR0104
+U 1 1 5EEB455F
+P 4950 3650
+F 0 "#PWR0104" H 4950 3400 50  0001 C CNN
+F 1 "Earth" H 4950 3500 50  0001 C CNN
+F 2 "" H 4950 3650 50  0001 C CNN
+F 3 "~" H 4950 3650 50  0001 C CNN
+	1    4950 3650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4950 3500 5050 3500
+$Comp
+L power:Earth #PWR0105
+U 1 1 5EEB5639
+P 5950 3650
+F 0 "#PWR0105" H 5950 3400 50  0001 C CNN
+F 1 "Earth" H 5950 3500 50  0001 C CNN
+F 2 "" H 5950 3650 50  0001 C CNN
+F 3 "~" H 5950 3650 50  0001 C CNN
+	1    5950 3650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5950 3300 6050 3300
+Wire Wire Line
+	6050 3100 5950 3100
+Wire Wire Line
+	5950 3100 5950 3200
+Connection ~ 5950 3300
+Wire Wire Line
+	6050 3200 5950 3200
+Connection ~ 5950 3200
+Wire Wire Line
+	5950 3200 5950 3300
+Wire Wire Line
+	5950 3000 6050 3000
+Wire Wire Line
+	6900 3200 7100 3200
+Wire Wire Line
+	6900 3300 7350 3300
+$Comp
+L power:Earth #PWR0106
+U 1 1 5EEBADBA
+P 7550 3650
+F 0 "#PWR0106" H 7550 3400 50  0001 C CNN
+F 1 "Earth" H 7550 3500 50  0001 C CNN
+F 2 "" H 7550 3650 50  0001 C CNN
+F 3 "~" H 7550 3650 50  0001 C CNN
+	1    7550 3650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5950 3300 5950 3650
+Wire Wire Line
+	4950 3650 4950 3500
+Wire Wire Line
+	7550 3650 7550 2800
+Wire Wire Line
+	7550 2800 7800 2800
+$Comp
+L power:Earth #PWR0107
+U 1 1 5EEBE7D0
+P 7050 3650
+F 0 "#PWR0107" H 7050 3400 50  0001 C CNN
+F 1 "Earth" H 7050 3500 50  0001 C CNN
+F 2 "" H 7050 3650 50  0001 C CNN
+F 3 "~" H 7050 3650 50  0001 C CNN
+	1    7050 3650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7050 3650 7050 3100
+$Comp
+L Device:R_Small_US R1
+U 1 1 5EEBFD29
+P 7100 2950
+F 0 "R1" H 7168 2996 50  0000 L CNN
+F 1 "1K" H 7168 2905 50  0000 L CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 7100 2950 50  0001 C CNN
+F 3 "~" H 7100 2950 50  0001 C CNN
+	1    7100 2950
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R_Small_US R2
+U 1 1 5EEC0450
+P 7350 2950
+F 0 "R2" H 7418 2996 50  0000 L CNN
+F 1 "1K" H 7418 2905 50  0000 L CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 7350 2950 50  0001 C CNN
+F 3 "~" H 7350 2950 50  0001 C CNN
+	1    7350 2950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7350 3050 7350 3300
+Connection ~ 7350 3300
+Wire Wire Line
+	7350 3300 7650 3300
+Wire Wire Line
+	7100 3050 7100 3200
+Connection ~ 7100 3200
+Wire Wire Line
+	7100 3200 7700 3200
+Wire Wire Line
+	7350 2850 7350 2750
+Wire Wire Line
+	7350 2750 7100 2750
+Wire Wire Line
+	7100 2750 7100 2850
+Wire Wire Line
+	7100 2750 6900 2750
+Connection ~ 7100 2750
+Connection ~ 6900 2750
+Wire Wire Line
+	6900 2750 6900 3000
+NoConn ~ 7800 3500
+NoConn ~ 7800 3400
+NoConn ~ 7800 3300
+NoConn ~ 7800 3200
+NoConn ~ 5050 3400
+NoConn ~ 5050 3300
+NoConn ~ 5050 3200
+NoConn ~ 5050 3100
+NoConn ~ 5050 3000
+NoConn ~ 5050 2900
+$Comp
+L Sensor_Temperature:LM35-LP U2
+U 1 1 5EEF53D3
+P 4150 2800
+F 0 "U2" H 3821 2846 50  0000 R CNN
+F 1 "LM35-LP" H 3821 2755 50  0000 R CNN
+F 2 "digikey-footprints:TO-92-3" H 4200 2550 50  0001 L CNN
+F 3 "http://www.ti.com/lit/ds/symlink/lm35.pdf" H 4150 2800 50  0001 C CNN
+	1    4150 2800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4550 2800 5050 2800
+$Comp
+L power:+5V #PWR0108
+U 1 1 5EEF827C
+P 4150 2400
+F 0 "#PWR0108" H 4150 2250 50  0001 C CNN
+F 1 "+5V" H 4165 2573 50  0000 C CNN
+F 2 "" H 4150 2400 50  0001 C CNN
+F 3 "" H 4150 2400 50  0001 C CNN
+	1    4150 2400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4150 2500 4150 2400
+$Comp
+L power:Earth #PWR0109
+U 1 1 5EEF9063
+P 4150 3250
+F 0 "#PWR0109" H 4150 3000 50  0001 C CNN
+F 1 "Earth" H 4150 3100 50  0001 C CNN
+F 2 "" H 4150 3250 50  0001 C CNN
+F 3 "~" H 4150 3250 50  0001 C CNN
+	1    4150 3250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4150 3250 4150 3100
+$EndSCHEMATC

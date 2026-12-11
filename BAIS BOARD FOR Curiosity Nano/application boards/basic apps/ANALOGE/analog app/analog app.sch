@@ -1,0 +1,162 @@
+EESchema Schematic File Version 4
+EELAYER 29 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Sensor_Temperature:LM35-LP U2
+U 1 1 5EE86C8F
+P 7500 4800
+F 0 "U2" H 7171 4846 50  0000 R CNN
+F 1 "LM35-LP" H 7171 4755 50  0000 R CNN
+F 2 "TO_SOT_Packages_THT:TO-92_Inline_Wide" H 7550 4550 50  0001 L CNN
+F 3 "http://www.ti.com/lit/ds/symlink/lm35.pdf" H 7500 4800 50  0001 C CNN
+	1    7500 4800
+	1    0    0    -1  
+$EndComp
+$Comp
+L analogapp:APP_Header U1
+U 1 1 5EE88855
+P 6450 3050
+F 0 "U1" H 6525 4781 50  0000 C CNN
+F 1 "APP_Header" H 6525 4690 50  0000 C CNN
+F 2 "digikey-footprints:Curiosity_Nano" H 6950 4450 50  0001 C CNN
+F 3 "" H 6950 4450 50  0001 C CNN
+	1    6450 3050
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R_Small_US R2
+U 1 1 5EE89CCE
+P 8600 3750
+F 0 "R2" H 8668 3796 50  0000 L CNN
+F 1 "R_Small_US" H 8668 3705 50  0000 L CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 8600 3750 50  0001 C CNN
+F 3 "~" H 8600 3750 50  0001 C CNN
+	1    8600 3750
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R_PHOTO R1
+U 1 1 5EE8B0E9
+P 8600 3300
+F 0 "R1" H 8670 3346 50  0000 L CNN
+F 1 "R_PHOTO" H 8670 3255 50  0000 L CNN
+F 2 "Resistors_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 8650 3050 50  0001 L CNN
+F 3 "~" H 8600 3250 50  0001 C CNN
+	1    8600 3300
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8600 3650 8600 3550
+$Comp
+L power:GND #PWR0101
+U 1 1 5EE8D7ED
+P 8600 4050
+F 0 "#PWR0101" H 8600 3800 50  0001 C CNN
+F 1 "GND" H 8605 3877 50  0000 C CNN
+F 2 "" H 8600 4050 50  0001 C CNN
+F 3 "" H 8600 4050 50  0001 C CNN
+	1    8600 4050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8600 4050 8600 3850
+$Comp
+L power:+5V #PWR0102
+U 1 1 5EE8E027
+P 8600 3000
+F 0 "#PWR0102" H 8600 2850 50  0001 C CNN
+F 1 "+5V" H 8615 3173 50  0000 C CNN
+F 2 "" H 8600 3000 50  0001 C CNN
+F 3 "" H 8600 3000 50  0001 C CNN
+	1    8600 3000
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR0103
+U 1 1 5EE8F58D
+P 6400 1250
+F 0 "#PWR0103" H 6400 1100 50  0001 C CNN
+F 1 "+5V" H 6415 1423 50  0000 C CNN
+F 2 "" H 6400 1250 50  0001 C CNN
+F 3 "" H 6400 1250 50  0001 C CNN
+	1    6400 1250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8600 3150 8600 3000
+Wire Wire Line
+	6400 1250 6400 1500
+Wire Wire Line
+	8600 3550 7150 3550
+Connection ~ 8600 3550
+Wire Wire Line
+	8600 3550 8600 3450
+$Comp
+L power:+5V #PWR0104
+U 1 1 5EE9CEDA
+P 7500 4350
+F 0 "#PWR0104" H 7500 4200 50  0001 C CNN
+F 1 "+5V" H 7515 4523 50  0000 C CNN
+F 2 "" H 7500 4350 50  0001 C CNN
+F 3 "" H 7500 4350 50  0001 C CNN
+	1    7500 4350
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR0105
+U 1 1 5EE9D91A
+P 7500 5300
+F 0 "#PWR0105" H 7500 5050 50  0001 C CNN
+F 1 "GND" H 7505 5127 50  0000 C CNN
+F 2 "" H 7500 5300 50  0001 C CNN
+F 3 "" H 7500 5300 50  0001 C CNN
+	1    7500 5300
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7500 5300 7500 5100
+Wire Wire Line
+	7500 4350 7500 4500
+$Comp
+L power:GND #PWR0106
+U 1 1 5EEA2226
+P 6550 4300
+F 0 "#PWR0106" H 6550 4050 50  0001 C CNN
+F 1 "GND" H 6555 4127 50  0000 C CNN
+F 2 "" H 6550 4300 50  0001 C CNN
+F 3 "" H 6550 4300 50  0001 C CNN
+	1    6550 4300
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6650 4000 6650 4100
+Wire Wire Line
+	6650 4100 6550 4100
+Wire Wire Line
+	6450 4100 6450 4000
+Wire Wire Line
+	6550 4000 6550 4100
+Connection ~ 6550 4100
+Wire Wire Line
+	6550 4100 6450 4100
+Wire Wire Line
+	6550 4300 6550 4100
+Wire Wire Line
+	7900 4800 7900 3450
+Wire Wire Line
+	7150 3450 7900 3450
+NoConn ~ 6600 1500
+NoConn ~ 5900 3550
+$EndSCHEMATC

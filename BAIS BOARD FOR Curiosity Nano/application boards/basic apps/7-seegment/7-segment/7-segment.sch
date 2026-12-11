@@ -1,0 +1,446 @@
+EESchema Schematic File Version 4
+LIBS:7-segment-cache
+EELAYER 29 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L 7segment4degit:DIGITAL_APP_APP_Header U1
+U 1 1 5EEBA9E8
+P 5150 3250
+F 0 "U1" H 5225 4981 50  0000 C CNN
+F 1 "DIGITAL_APP_APP_Header" H 5225 4890 50  0000 C CNN
+F 2 "digikey-footprints:Curiosity_Nano" H 5650 4650 50  0001 C CNN
+F 3 "" H 5650 4650 50  0001 C CNN
+	1    5150 3250
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR01
+U 1 1 5EEBF5B0
+P 5100 1450
+F 0 "#PWR01" H 5100 1300 50  0001 C CNN
+F 1 "+5V" H 5115 1623 50  0000 C CNN
+F 2 "" H 5100 1450 50  0001 C CNN
+F 3 "" H 5100 1450 50  0001 C CNN
+	1    5100 1450
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR02
+U 1 1 5EEC052C
+P 5250 4450
+F 0 "#PWR02" H 5250 4200 50  0001 C CNN
+F 1 "GND" H 5255 4277 50  0000 C CNN
+F 2 "" H 5250 4450 50  0001 C CNN
+F 3 "" H 5250 4450 50  0001 C CNN
+	1    5250 4450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5350 4200 5350 4300
+Wire Wire Line
+	5350 4300 5250 4300
+Wire Wire Line
+	5150 4300 5150 4200
+Wire Wire Line
+	5250 4200 5250 4300
+Connection ~ 5250 4300
+Wire Wire Line
+	5250 4300 5150 4300
+Wire Wire Line
+	5100 1700 5100 1450
+Wire Wire Line
+	5250 4300 5250 4450
+Wire Wire Line
+	3950 4750 3950 3450
+Wire Wire Line
+	3950 3450 4600 3450
+Wire Wire Line
+	4600 3350 3650 3350
+Wire Wire Line
+	3650 3350 3650 4750
+Wire Wire Line
+	3350 4750 3350 3250
+Wire Wire Line
+	3350 3250 4600 3250
+Wire Wire Line
+	4600 3150 3000 3150
+Wire Wire Line
+	3000 3150 3000 4750
+Wire Wire Line
+	2650 4750 2650 3050
+Wire Wire Line
+	2650 3050 4600 3050
+Wire Wire Line
+	4600 2950 2350 2950
+Wire Wire Line
+	2350 2950 2350 4750
+Wire Wire Line
+	2050 4750 2050 2850
+Wire Wire Line
+	2050 2850 4600 2850
+Wire Wire Line
+	4600 2750 1650 2750
+Wire Wire Line
+	1650 2750 1650 4750
+NoConn ~ 4600 2650
+NoConn ~ 4600 2550
+NoConn ~ 4600 2450
+NoConn ~ 4600 2350
+NoConn ~ 4600 2250
+NoConn ~ 4600 2150
+NoConn ~ 5300 1700
+NoConn ~ 4600 3750
+NoConn ~ 5850 3750
+NoConn ~ 5850 3650
+$Comp
+L Device:R_Small_US R12
+U 1 1 5EEE9048
+P 7750 4850
+F 0 "R12" V 7545 4850 50  0000 C CNN
+F 1 "10K" V 7636 4850 50  0000 C CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 7750 4850 50  0001 C CNN
+F 3 "~" H 7750 4850 50  0001 C CNN
+	1    7750 4850
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R_Small_US R11
+U 1 1 5EEED768
+P 7750 4000
+F 0 "R11" V 7545 4000 50  0000 C CNN
+F 1 "10K" V 7636 4000 50  0000 C CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 7750 4000 50  0001 C CNN
+F 3 "~" H 7750 4000 50  0001 C CNN
+	1    7750 4000
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R_Small_US R10
+U 1 1 5EEEDB50
+P 7750 3100
+F 0 "R10" V 7545 3100 50  0000 C CNN
+F 1 "10K" V 7636 3100 50  0000 C CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 7750 3100 50  0001 C CNN
+F 3 "~" H 7750 3100 50  0001 C CNN
+	1    7750 3100
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R_Small_US R9
+U 1 1 5EEEDF5B
+P 7750 2200
+F 0 "R9" V 7545 2200 50  0000 C CNN
+F 1 "10K" V 7636 2200 50  0000 C CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 7750 2200 50  0001 C CNN
+F 3 "~" H 7750 2200 50  0001 C CNN
+	1    7750 2200
+	0    1    1    0   
+$EndComp
+$Comp
+L Transistor_BJT:BC847 Q1
+U 1 1 5EED1011
+P 8400 2200
+F 0 "Q1" H 8591 2246 50  0000 L CNN
+F 1 "BC847" H 8591 2155 50  0000 L CNN
+F 2 "TO_SOT_Packages_SMD:SOT-323_SC-70" H 8600 2125 50  0001 L CIN
+F 3 "https://www.onsemi.com/pub/Collateral/BC846AWT1-D.PDF" H 8400 2200 50  0001 L CNN
+	1    8400 2200
+	1    0    0    -1  
+$EndComp
+$Comp
+L Transistor_BJT:BC847 Q2
+U 1 1 5EED0963
+P 8400 3100
+F 0 "Q2" H 8591 3146 50  0000 L CNN
+F 1 "BC847" H 8591 3055 50  0000 L CNN
+F 2 "TO_SOT_Packages_SMD:SOT-323_SC-70" H 8600 3025 50  0001 L CIN
+F 3 "https://www.onsemi.com/pub/Collateral/BC846AWT1-D.PDF" H 8400 3100 50  0001 L CNN
+	1    8400 3100
+	1    0    0    -1  
+$EndComp
+$Comp
+L Transistor_BJT:BC847 Q3
+U 1 1 5EECF8DD
+P 8400 4000
+F 0 "Q3" H 8591 4046 50  0000 L CNN
+F 1 "BC847" H 8591 3955 50  0000 L CNN
+F 2 "TO_SOT_Packages_SMD:SOT-323_SC-70" H 8600 3925 50  0001 L CIN
+F 3 "https://www.onsemi.com/pub/Collateral/BC846AWT1-D.PDF" H 8400 4000 50  0001 L CNN
+	1    8400 4000
+	1    0    0    -1  
+$EndComp
+$Comp
+L Transistor_BJT:BC847 Q4
+U 1 1 5EECEC21
+P 8400 4850
+F 0 "Q4" H 8591 4896 50  0000 L CNN
+F 1 "BC847" H 8591 4805 50  0000 L CNN
+F 2 "TO_SOT_Packages_SMD:SOT-323_SC-70" H 8600 4775 50  0001 L CIN
+F 3 "https://www.onsemi.com/pub/Collateral/BC846AWT1-D.PDF" H 8400 4850 50  0001 L CNN
+	1    8400 4850
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R_Small_US R1
+U 1 1 5EEFEC85
+P 1650 4850
+F 0 "R1" V 1445 4850 50  0000 C CNN
+F 1 "10K" V 1536 4850 50  0000 C CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 1650 4850 50  0001 C CNN
+F 3 "~" H 1650 4850 50  0001 C CNN
+	1    1650 4850
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:R_Small_US R2
+U 1 1 5EEFFFDA
+P 2050 4850
+F 0 "R2" V 1845 4850 50  0000 C CNN
+F 1 "10K" V 1936 4850 50  0000 C CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 2050 4850 50  0001 C CNN
+F 3 "~" H 2050 4850 50  0001 C CNN
+	1    2050 4850
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:R_Small_US R3
+U 1 1 5EF00432
+P 2350 4850
+F 0 "R3" V 2145 4850 50  0000 C CNN
+F 1 "10K" V 2236 4850 50  0000 C CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 2350 4850 50  0001 C CNN
+F 3 "~" H 2350 4850 50  0001 C CNN
+	1    2350 4850
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:R_Small_US R4
+U 1 1 5EF007B8
+P 2650 4850
+F 0 "R4" V 2445 4850 50  0000 C CNN
+F 1 "10K" V 2536 4850 50  0000 C CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 2650 4850 50  0001 C CNN
+F 3 "~" H 2650 4850 50  0001 C CNN
+	1    2650 4850
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:R_Small_US R5
+U 1 1 5EF00982
+P 3000 4850
+F 0 "R5" V 2795 4850 50  0000 C CNN
+F 1 "10K" V 2886 4850 50  0000 C CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 3000 4850 50  0001 C CNN
+F 3 "~" H 3000 4850 50  0001 C CNN
+	1    3000 4850
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:R_Small_US R6
+U 1 1 5EF00DBA
+P 3350 4850
+F 0 "R6" V 3145 4850 50  0000 C CNN
+F 1 "10K" V 3236 4850 50  0000 C CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 3350 4850 50  0001 C CNN
+F 3 "~" H 3350 4850 50  0001 C CNN
+	1    3350 4850
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:R_Small_US R7
+U 1 1 5EF010C7
+P 3650 4850
+F 0 "R7" V 3445 4850 50  0000 C CNN
+F 1 "10K" V 3536 4850 50  0000 C CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 3650 4850 50  0001 C CNN
+F 3 "~" H 3650 4850 50  0001 C CNN
+	1    3650 4850
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:R_Small_US R8
+U 1 1 5EF01497
+P 3950 4850
+F 0 "R8" V 3745 4850 50  0000 C CNN
+F 1 "10K" V 3836 4850 50  0000 C CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 3950 4850 50  0001 C CNN
+F 3 "~" H 3950 4850 50  0001 C CNN
+	1    3950 4850
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	7850 4850 8200 4850
+Wire Wire Line
+	7850 4000 8200 4000
+Wire Wire Line
+	7850 3100 8200 3100
+Wire Wire Line
+	7850 2200 8200 2200
+$Comp
+L power:GND #PWR06
+U 1 1 5EF1BB42
+P 8500 5150
+F 0 "#PWR06" H 8500 4900 50  0001 C CNN
+F 1 "GND" H 8505 4977 50  0000 C CNN
+F 2 "" H 8500 5150 50  0001 C CNN
+F 3 "" H 8500 5150 50  0001 C CNN
+	1    8500 5150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8500 5150 8500 5050
+$Comp
+L power:GND #PWR05
+U 1 1 5EF1E765
+P 8500 4300
+F 0 "#PWR05" H 8500 4050 50  0001 C CNN
+F 1 "GND" H 8505 4127 50  0000 C CNN
+F 2 "" H 8500 4300 50  0001 C CNN
+F 3 "" H 8500 4300 50  0001 C CNN
+	1    8500 4300
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8500 4300 8500 4200
+$Comp
+L power:GND #PWR04
+U 1 1 5EF1F674
+P 8500 3400
+F 0 "#PWR04" H 8500 3150 50  0001 C CNN
+F 1 "GND" H 8505 3227 50  0000 C CNN
+F 2 "" H 8500 3400 50  0001 C CNN
+F 3 "" H 8500 3400 50  0001 C CNN
+	1    8500 3400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8500 3400 8500 3300
+$Comp
+L power:GND #PWR03
+U 1 1 5EF20422
+P 8500 2500
+F 0 "#PWR03" H 8500 2250 50  0001 C CNN
+F 1 "GND" H 8505 2327 50  0000 C CNN
+F 2 "" H 8500 2500 50  0001 C CNN
+F 3 "" H 8500 2500 50  0001 C CNN
+	1    8500 2500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8500 2500 8500 2400
+Wire Wire Line
+	8500 4650 8500 4550
+Wire Wire Line
+	6000 3450 5850 3450
+Wire Wire Line
+	8500 3800 8500 3700
+Wire Wire Line
+	6100 3350 5850 3350
+Wire Wire Line
+	8500 2900 8500 2800
+Wire Wire Line
+	8500 1900 8500 2000
+NoConn ~ 5850 2950
+NoConn ~ 5850 2850
+NoConn ~ 5850 2750
+$Comp
+L 7segment4degit:7-SEGMENT U2
+U 1 1 5EF3FA1B
+P 5500 5150
+F 0 "U2" H 5525 5325 50  0000 C CNN
+F 1 "7-SEGMENT" H 5525 5234 50  0000 C CNN
+F 2 "7-segment:DIP-12_300_ELL" H 5500 5250 50  0001 C CNN
+F 3 "https://datasheet.lcsc.com/szlcsc/1808301537_ARKLED-Wuxi-ARK-Tech-Elec-SR420281N-33_C252224.pdf" H 5500 5250 50  0001 C CNN
+	1    5500 5150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4400 5200 3950 5200
+Wire Wire Line
+	3950 5200 3950 4950
+Wire Wire Line
+	4400 5300 3650 5300
+Wire Wire Line
+	3650 5300 3650 4950
+Wire Wire Line
+	4400 5400 3350 5400
+Wire Wire Line
+	3350 5400 3350 4950
+Wire Wire Line
+	4400 5500 3000 5500
+Wire Wire Line
+	3000 5500 3000 4950
+Wire Wire Line
+	4400 5600 2650 5600
+Wire Wire Line
+	2650 5600 2650 4950
+Wire Wire Line
+	4400 5700 2350 5700
+Wire Wire Line
+	2350 5700 2350 4950
+Wire Wire Line
+	4400 5800 2050 5800
+Wire Wire Line
+	2050 5800 2050 4950
+Wire Wire Line
+	4400 5900 1650 5900
+Wire Wire Line
+	1650 5900 1650 4950
+Wire Wire Line
+	6000 4850 7650 4850
+Wire Wire Line
+	6000 3450 6000 4850
+Wire Wire Line
+	6100 4000 7650 4000
+Wire Wire Line
+	6100 3350 6100 4000
+Wire Wire Line
+	7500 3250 7500 3100
+Wire Wire Line
+	7500 3100 7650 3100
+Wire Wire Line
+	5850 3250 7500 3250
+Wire Wire Line
+	7450 3150 7450 2200
+Wire Wire Line
+	7450 2200 7650 2200
+Wire Wire Line
+	5850 3150 7450 3150
+Wire Wire Line
+	6650 5400 7300 5400
+Wire Wire Line
+	7300 5400 7300 4550
+Wire Wire Line
+	7300 4550 8500 4550
+Wire Wire Line
+	6650 5500 7250 5500
+Wire Wire Line
+	7250 5500 7250 3700
+Wire Wire Line
+	7250 3700 8500 3700
+Wire Wire Line
+	6650 5600 7200 5600
+Wire Wire Line
+	7200 5600 7200 2800
+Wire Wire Line
+	7200 2800 8500 2800
+Wire Wire Line
+	6650 5700 7150 5700
+Wire Wire Line
+	7150 5700 7150 1900
+Wire Wire Line
+	7150 1900 8500 1900
+NoConn ~ 5850 3050
+$EndSCHEMATC

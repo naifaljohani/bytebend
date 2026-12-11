@@ -1,0 +1,17 @@
+# KiCad backups
+*.bak
+*.bck
+*-bak
+*.kicad_pcb-bak
+_saved_*
+*-backups/
+\#auto_saved_files#
+~*.lck
+
+# KiCad caches and local state
+fp-info-cache
+*.kicad_prl
+
+# Archived copies of Gerbers already in the repo
+*.rar
+*.zip
