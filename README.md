@@ -45,3 +45,9 @@ Each application board folder holds its schematic (`.sch`), PCB (`.kicad_pcb`), 
 Open the `.pro` / `.kicad_pro` file of a board in KiCad. The `*-cache.lib` files are kept so the schematics open with the right symbols on any machine.
 
 KiCad backups, caches and archived copies of the Gerbers are excluded via `.gitignore`.
+
+## License
+
+Copyright Naif Aljohani.
+
+Licensed under [CERN-OHL-P-2.0](LICENSE).
